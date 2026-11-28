@@ -1,0 +1,27 @@
+
+/*modify header rules*/
+
+.navbar-inverse {
+  background-color: #ffffff;
+  border-bottom: 1px solid black;
+}
+
+.navbar-inverse .navbar-nav>li>a:focus, .navbar-inverse .navbar-nav>li>a {
+  color:#000000;
+}
+
+.navbar-inverse .navbar-nav>li>a:focus, .navbar-inverse .navbar-nav>li>a:hover {
+  color:#990604;
+}
+
+.navbar-inverse .navbar-brand {
+  color:#000000;
+}
+
+.navbar-inverse .navbar-brand:hover {
+  color:#074383;
+}
+
+.navbar-toggle {
+  background-color: #000000;
+}

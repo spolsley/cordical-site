@@ -1,0 +1,22 @@
+body {
+  padding-top: 50px;
+}
+
+.starter-template {
+  padding: 40px 15px;
+  text-align: center;
+}
+
+/* ---- particles.js container ---- */
+
+#particles-js{
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+}
+
+#particles-js canvas {
+  position: absolute;
+  height: 650px;
+  top: 50px;
+}
